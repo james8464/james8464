@@ -1,6 +1,6 @@
 # James Durup
 
-I study AI, data and management at **ESSEC Business School and CentraleSupélec**. I want to build tools that help investment analysts check the numbers AI systems extract from financial reports.
+I study AI, data and management at **ESSEC Business School and CentraleSupélec**. I build tools to help investment analysts check AI-generated financial claims against company filings.
 
 **Summer 2027** · Seeking a financial AI or data science internship in Paris or London · [LinkedIn](https://www.linkedin.com/in/james-alexander-durup-85738831a/) · [Email](mailto:james.durup@essec.edu)
 
@@ -13,6 +13,14 @@ I study AI, data and management at **ESSEC Business School and CentraleSupélec*
 The scoring rule matters. Allow ten times as much numerical error and GLM’s gain falls from **8.89 to 1.83 percentage points**.
 
 [Change the tolerance](https://james8464.github.io/finqa-reliability/) · [Read the one-page note](https://github.com/james8464/finqa-reliability/blob/main/FinQA-Research-Note.pdf) · [Reproduce the results in Python](https://github.com/james8464/finqa-reliability#reproduce-the-results)
+
+## Can you spot the wrong year?
+
+[**Try Filing Check**](https://james8464.github.io/filing-check/) · [Source and 19 tests](https://github.com/james8464/filing-check)
+
+The example puts $96,995 million of Apple net income in FY2024. The number is real, but it belongs to FY2023. Open the flagged result to see the correct year, the filing page and the size of the discrepancy.
+
+I built this browser prototype with Codex assistance to test the lesson from FinQA. Switch from rounded to exact comparisons and watch what happens to the revenue claim. The checker uses 31 reported values from Apple’s FY2024 10-K and runs locally in the browser.
 
 ## Merged open-source contributions
 
