@@ -1,40 +1,32 @@
-<h1 align="center">James Durup</h1>
+# James Durup
 
-<p align="center"><strong>I build tools that make complex things feel simple.</strong></p>
+I study AI, data and management at **ESSEC Business School and CentraleSupélec**. I want to build tools that help investment analysts check the numbers AI systems extract from financial reports.
 
-<p align="center">Student at ESSEC Business School and CentraleSupélec.</p>
+**Summer 2027** · Seeking a financial AI or data science internship in Paris or London · [LinkedIn](https://www.linkedin.com/in/james-alexander-durup-85738831a/) · [Email](mailto:james.durup@essec.edu)
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-mobile-dark.jpg">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.jpg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg">
-  <img src="assets/hero-light.jpg" alt="An abstract loop of brushed aluminum with a translucent glass edge.">
-</picture>
+## When an AI gives you a formula and a different answer, which do you trust?
 
-<p align="center"><a href="#other-work">Other work</a> · <a href="#connect">Connect</a></p>
+[FinQA Reliability Lab](https://github.com/james8464/finqa-reliability) compares four models on the same 1,147 financial questions. Running the formula fixed 120 answers for GLM and broke 18. For Qwen, it fixed just five and broke 63.
 
----
+[![Change in accuracy in percentage points when running each model's calculation. GLM +8.89, Hy4 −0.87, DeepSeek −0.96, Qwen −5.06.](assets/finqa-results.svg)](https://james8464.github.io/finqa-reliability/)
 
-## Other work
+The scoring rule matters. Allow ten times as much numerical error and GLM’s gain falls from **8.89 to 1.83 percentage points**.
 
-### [macOS Camera](https://github.com/james8464/macOS-Camera)
+[Change the tolerance](https://james8464.github.io/finqa-reliability/) · [Read the one-page note](https://github.com/james8464/finqa-reliability/blob/main/FinQA-Research-Note.pdf) · [Reproduce the results in Python](https://github.com/james8464/finqa-reliability#reproduce-the-results)
 
-A camera app for Mac with the familiar feel of the iPhone and iPad camera experience.
+## Merged open-source contributions
 
-### [Past Paper Generation](https://github.com/james8464/Past-paper-generation)
+| Project | What I fixed |
+| --- | --- |
+| [Rhinotape #64](https://github.com/Hoaiduc195/rhinotape/pull/64) | Preserved token usage when a streamed AI response fails or ends early. |
+| [Truthlint #11](https://github.com/harshith7002/truthlint/pull/11) and [#12](https://github.com/harshith7002/truthlint/pull/12) | Added support for tox.toml and stopped Makefile definitions being mistaken for build targets. |
+| [xdfdet #7](https://github.com/mertkayacs/xdfdet/pull/7) | Added checks for missing or invalid input directories before processing images. |
 
-A tool that generates A-level practice papers.
+## Other things I build
 
-### [Notes for Casio fx-CG50](https://github.com/james8464/notes-addin-casio-fx-cg50)
+- [Keldin](https://github.com/james8464/Keldin) · A macOS app and Python backend that generate A-level practice papers and check their answer keys and print layouts.
+- [Finn](https://github.com/james8464/finn) · On-device workout feedback for iPhone and Apple Watch. Our team placed second in a two-day build challenge.
+- [Notes for Casio fx-CG50](https://james8464.github.io/notes-addin-casio-fx-cg50/) · A searchable text reader for a graphing calculator.
+- [macOS Camera](https://github.com/james8464/macOS-Camera) · A camera app that brings an iPhone-style viewfinder to the Mac.
 
-An open-source add-in for browsing, reading, and searching text notes on a calculator.
-
----
-
-## What I work with
-
-Swift · Python · TypeScript · React · Figma
-
-## Connect
-
-[Email](mailto:james.durup@essec.edu) · [LinkedIn](https://linkedin.com/in/james-alexander-durup) · [Medium](https://medium.com/@james.durup01) · [Instagram](https://instagram.com/james.d634)
+[Medium](https://medium.com/@james.durup01) · [Instagram](https://instagram.com/james.d634)
