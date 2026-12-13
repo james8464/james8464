@@ -44,7 +44,7 @@ I developed and tested these three patches with Codex assistance.
 ## Other things I build
 
 - [Keldin](https://github.com/james8464/Keldin) · A macOS app and Python backend that generate A-level practice papers and check their answer keys and print layouts.
-- [Finn](https://github.com/james8464/finn) · On-device workout feedback for iPhone and Apple Watch. Our team placed second in a two-day build challenge.
+- [Finn](https://github.com/james8464/finn) · On-device workout feedback for iPhone and Apple Watch. Our team placed second in a two-day build challenge. [See the synthetic replay results](assets/Finn.pdf).
 - [Notes for Casio fx-CG50](https://james8464.github.io/notes-addin-casio-fx-cg50/) · A searchable text reader for a graphing calculator.
 - [macOS Camera](https://github.com/james8464/macOS-Camera) · A camera app that brings an iPhone-style viewfinder to the Mac.
 
