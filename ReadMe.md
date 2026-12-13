@@ -22,7 +22,18 @@ The example puts $96,995 million of Apple net income in FY2024. The number is re
 
 I built this browser prototype with Codex assistance to test the lesson from FinQA. Switch from rounded to exact comparisons and watch what happens to the revenue claim. The checker uses 31 reported values from Apple’s FY2024 10-K and runs locally in the browser.
 
-## Merged open-source contributions
+## Open-source contributions
+
+### Quantitative finance · submitted for review
+
+In [PyPortfolioOpt #788](https://github.com/PyPortfolio/PyPortfolioOpt/pull/788), I reproduced a case where a bad quote flipped the direction of a proposed trade. With a budget of USD 10,000 and a price of −10 USD, the allocator returned a **short position of 1,000 shares** for a long-only portfolio. My patch rejects invalid prices before allocating shares. All five new tests failed before the fix, and all 22 allocation tests passed afterwards.
+
+- [QuantStats #599](https://github.com/ranaroussi/quantstats/pull/599) · Keep monthly returns and distribution calculations working when price columns have numeric or duplicate names.
+- [ffn #504](https://github.com/pmorissette/ffn/pull/504) · When one asset has no prices for the period, leave its values missing and rescale the other assets as usual.
+
+I developed and tested these three patches with Codex assistance.
+
+### Merged fixes
 
 | Project | What I fixed |
 | --- | --- |
