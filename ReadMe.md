@@ -16,11 +16,11 @@ The scoring rule matters. Allow ten times as much numerical error and GLM’s ga
 
 ## Can you spot the wrong year?
 
-[**Try Filing Check**](https://james8464.github.io/filing-check/) · [Source and 19 tests](https://github.com/james8464/filing-check)
+[**Try Filing Check**](https://james8464.github.io/filing-check/) · [Source and 22 tests](https://github.com/james8464/filing-check)
 
 The example puts $96,995 million of Apple net income in FY2024. The number is real, but it belongs to FY2023. Open the flagged result to see the correct year, the filing page and the size of the discrepancy.
 
-I built this browser prototype with Codex assistance to test the lesson from FinQA. Switch from rounded to exact comparisons and watch what happens to the revenue claim. The checker uses 31 reported values from Apple’s FY2024 10-K and runs locally in the browser.
+I built this browser prototype with Codex assistance to test the lesson from FinQA. Switch from rounded to exact comparisons and watch what happens to the revenue claim. Try `FY2024 revenue = $391.035m` to see a million-versus-billion mix-up. The checker uses 31 reported values from Apple’s FY2024 10-K and runs locally in the browser.
 
 ## Open-source contributions
 
