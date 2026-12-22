@@ -1,6 +1,6 @@
 # James Durup
 
-I study AI, data and management at ESSEC and CentraleSupélec. At BS-Finance I lead four student teams comparing ways to build portfolios from stock shortlists.
+I study AI, data and management at ESSEC and CentraleSupélec. At BS-Finance I coordinate four teams building €2,500 model portfolios. Each starts with a shortlist of 8–10 stocks. We compare equal weighting, Markowitz optimisation, Monte Carlo simulation and a rules-based strategy.
 
 I'm looking for a **data science or financial AI internship in London or Paris** between 14 June and 26 August 2027.
 
@@ -8,7 +8,7 @@ I'm looking for a **data science or financial AI internship in London or Paris**
 
 ## Financial data
 
-[**Filing Check**](https://james8464.github.io/filing-check/) catches mistakes that are easy to miss. Apple's $96,995 million net income figure looks plausible in a 2024 summary. It belongs to 2023. The checker finds the matching year and shows you the row in the filing. It covers 59 figures from Apple and Microsoft. [Source and tests](https://github.com/james8464/filing-check)
+[**Filing Check**](https://james8464.github.io/filing-check/) checks figures against annual reports. In the Apple example, try `FY2024 net income = $96,995m`. The checker points you to the 2023 column where that figure appears. It covers 59 figures from Apple and Microsoft. [Source and tests](https://github.com/james8464/filing-check)
 
 [**FinQA Reliability Lab**](https://github.com/james8464/finqa-reliability) compares the answer a model gives with the result of running its own calculation. Across 1,147 questions, running the calculation corrected 120 GLM answers but introduced 18 errors. For Qwen it corrected five and introduced 63.
 
