@@ -10,11 +10,18 @@ I'm available for paid remote work alongside uni, mainly coding, design and proj
 
 At BS-Finance I coordinate four teams. Each builds a €2,500 model portfolio from a shortlist of 8–10 stocks. We compare equal weighting, Markowitz optimisation, Monte Carlo simulation and a rules-based strategy.
 
-If I enter `FY2024 net income = $96,995m` for Apple, [Filing Check](https://james8464.github.io/filing-check/) shows me where I've gone wrong. The figure is on page 29 of the annual report, in the 2023 column. I used 59 figures from [Apple and Microsoft](https://james8464.github.io/filing-check/#compare) to check 111 combinations of company, year and metric. [Source and tests](https://github.com/james8464/filing-check)
+If I enter `FY2024 net income = $96,995m` for Apple, [Filing Check](https://james8464.github.io/filing-check/) shows me where I've gone wrong. The figure is on page 29 of the annual report, in the 2023 column. I used 59 figures from [Apple and Microsoft](https://james8464.github.io/filing-check/#compare) to check 111 combinations of company, year and metric. [Source and tests](https://github.com/james8464/filing-check) · [My working for the Apple example](https://github.com/james8464/filing-check/blob/main/Filing-Check.pdf)
 
 For [FinQA Reliability Lab](https://github.com/james8464/finqa-reliability) I took 1,147 financial questions and checked each model's answer against its own calculation. Using the calculated result fixed 120 of GLM's answers and introduced 18 errors. For Qwen it fixed five and introduced 63.
 
-[![Change in accuracy in percentage points when running each model's calculation. GLM +8.89, Hy4 −0.87, DeepSeek −0.96, Qwen −5.06.](assets/finqa-results.svg)](https://james8464.github.io/finqa-reliability/)
+| Model | Correct as written | Correct after running the calculation | Change in percentage points |
+| --- | ---: | ---: | ---: |
+| GLM-5.3 Flash | 755 | 857 | +8.89 |
+| Hy4 Flash Free | 867 | 857 | -0.87 |
+| DeepSeek V4.1 Flash | 858 | 847 | -0.96 |
+| Qwen3.8 Flash | 869 | 811 | -5.06 |
+
+[Try both scoring rules](https://james8464.github.io/finqa-reliability/) · [Chart](assets/finqa-results.svg) · [Download the results](https://github.com/james8464/finqa-reliability/blob/main/summary.csv)
 
 When I [allowed more rounding](https://james8464.github.io/finqa-reliability/), both answers passed on [82 of GLM's 120 fixes](https://james8464.github.io/finqa-reliability/explore.html). Its gain fell from 8.89 to 1.83 percentage points. [One-page research note](https://github.com/james8464/finqa-reliability/blob/main/FinQA-Research-Note.pdf)
 
